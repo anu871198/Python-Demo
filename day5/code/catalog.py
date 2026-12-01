@@ -2,7 +2,7 @@
 catalog = {
     "NB-001": {"name": "Notebook", "price": 50, "stock": 25},
     "PN-001": {"name": "Pen", "price": 10, "stock": 100},
-    "PC-001": {"name": "Pencil", "price": 5, "stock": 0},
+    "PC-001": {"name": "Pencil", "price": 4, "stock": 0},
 }
 
 minimum_order_quantity = 5
